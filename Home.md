@@ -4,9 +4,9 @@
 flowchart LR
 
     subgraph 192.168.1.100
-        subgraph FileSystem [File System]
+        subgraph WebServer [Web Server<br/>localhost:8080]
         end
-        subgraph WebServer [Web Server]
+        subgraph FileSystem [File System]
         end
         subgraph EagleApp [Eagle App<br/>localhost:41595]
         end
@@ -26,7 +26,7 @@ flowchart LR
     MCPClient e2@==> MCPServer ==> EagleApp
     EagleApp ==> FileSystem
     FileSystem ==> EagleApp
-    WebServer ==> FileSystem
+    WebServer == mount ==> FileSystem
     MCPClient ==> WebServer
 
     e1@{ animate: true }
