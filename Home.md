@@ -27,7 +27,7 @@ flowchart LR
     EagleApp ==> FileSystem
     FileSystem ==> EagleApp
     WebServer == mount ==> FileSystem
-    MCPClient ==> WebServer
+    MCPClient == HTTP ==> WebServer
 
     e1@{ animate: true }
     e2@{ animate: true }
